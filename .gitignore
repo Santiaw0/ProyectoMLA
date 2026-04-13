@@ -1,0 +1,8 @@
+# Excluir la base de datos pesada
+Crimes_-_2001_to_Present.csv
+datosprocesadosmodelo.csv
+*.csv
+
+# Excluir carpetas de Python
+__pycache__/
+.ipynb_checkpoints/
